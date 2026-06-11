@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BMI Calculator</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #74ebd5, #acb6e5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 15px gray;
+            width: 300px;
+            text-align: center;
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            background: #4CAF50;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+
+        .result {
+            margin-top: 15px;
+            font-size: 18px;
+        }
+
+        .normal { color: green; }
+        .under { color: blue; }
+        .over { color: orange; }
+        .obese { color: red; }
+
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h2>BMI Calculator</h2>
+
+    <form method="POST">
+        <input type="number" name="weight" placeholder="Weight (kg)" required>
+        <input type="number" name="height" placeholder="Height (cm)" required>
+        <button type="submit">Calculate</button>
+    </form>
+
+    {% if bmi %}
+        <div class="result
+        {% if category == 'Normal' %}normal{% endif %}
+        {% if category == 'Underweight' %}under{% endif %}
+        {% if category == 'Overweight' %}over{% endif %}
+        {% if category == 'Obese' %}obese{% endif %}
+        ">
+            <h3>Your BMI: {{ bmi | round(2) }}</h3>
+            <h3>Category: {{ category }}</h3>
+        </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
