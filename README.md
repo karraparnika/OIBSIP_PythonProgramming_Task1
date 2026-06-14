@@ -50,6 +50,10 @@ http://127.0.0.1:10000
 
 Successfully developed a BMI Calculator that computes BMI values accurately and displays the corresponding health category through a web interface.
 
+## Read my full internship journey here: 
+
+👉 https://medium.com/@karraparnika28/my-internship-journey-with-oasis-infobyte-oibsip-experience-f31c5b7a62d6
+
 ## Author
 
 Parnika Karra
